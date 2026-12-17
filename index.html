@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klangraum</title>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#101814,#e9f1ec);--soft:light-dark(#4a5a51,#a9bcb1);
+--green:#228848;--deep:light-dark(#1b6e3a,#145a2f);--pist:light-dark(#e9f1ec,#16261d);--coral:#d6603c;--line:light-dark(#d7e3dc,#25392d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.1;margin:0}
+a{color:var(--green)}
+.band{padding-block:clamp(28px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+nav{position:sticky;top:0;z-index:2;background:var(--deep);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:20px;margin-right:auto;display:flex;align-items:center;gap:10px}
+nav a{color:#fff;text-decoration:none;padding:10px 4px;font-weight:600}
+nav a:hover,nav a:focus-visible{text-decoration:underline}
+.hero{background:var(--green);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(36px,5.5vw,56px);font-weight:800}
+.hero p{font-size:18px;max-width:34em;color:#eaf5ee}
+.hero svg{width:100%;max-width:420px;height:auto;justify-self:center;display:block}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.tags li{background:rgba(255,255,255,.16);border-radius:99px;padding:6px 14px;font-weight:600;font-size:15px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:300px}}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 40px;margin-top:28px}
+.feat h3{font-size:19px;margin-bottom:6px}
+.feat p{margin:0;color:var(--soft)}
+.feat div{border-top:3px solid var(--green);padding-top:14px}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+.lead{font-size:18px;color:var(--soft);max-width:46em;margin:12px 0 0}
+.priv{background:var(--pist)}
+.priv .wrap{max-width:820px}
+.priv h3{font-size:20px;margin:34px 0 8px}
+.priv p,.priv li{max-width:68ch}
+.priv ul{padding-left:1.2em}
+.sum{background:var(--bg);border-left:4px solid var(--coral);padding:16px 20px;margin:24px 0 0;border-radius:4px}
+.sum p{margin:0}
+.meta{color:var(--soft);font-size:15px}
+footer{background:var(--deep);color:#dcefe3;font-size:15px}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+<nav aria-label="Hauptnavigation"><div class="wrap">
+  <b><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#fff"/><rect x="21" y="10" width="22" height="44" rx="6" fill="#228848"/><circle cx="32" cy="20" r="4" fill="#fff"/><circle cx="32" cy="38" r="9" fill="#fff"/><circle cx="32" cy="38" r="4" fill="#228848"/></svg>Klangraum</b>
+  <a href="#start">Start</a><a href="#datenschutz">Datenschutz</a>
+</div></nav>
+
+<header class="hero band" id="start"><div class="wrap">
+  <div>
+    <h1>Deine Sonos-Lautsprecher, gesteuert vom iPhone</h1>
+    <p>Klangraum ist eine schlanke iPhone-App für das eigene Heimnetz. Sie findet deine Sonos-Lautsprecher im WLAN, spielt YouTube Music und TuneIn Radio ab und verwaltet deine YouTube-Playlists.</p>
+    <ul class="tags"><li>Räume &amp; Gruppen</li><li>YouTube Music</li><li>TuneIn Radio</li><li>Playlists</li><li>Lautstärketasten</li></ul>
+  </div>
+  <svg viewBox="0 0 420 420" role="img" aria-label="iPhone mit der Klangraum-App neben einem Lautsprecher">
+    <ellipse cx="220" cy="392" rx="170" ry="16" fill="#1b6e3a"/>
+    <rect x="268" y="150" width="120" height="236" rx="22" fill="#e9f1ec"/>
+    <rect x="268" y="150" width="22" height="236" rx="11" fill="#cfe2d6"/>
+    <circle cx="328" cy="200" r="18" fill="#228848"/><circle cx="328" cy="200" r="7" fill="#e9f1ec"/>
+    <circle cx="328" cy="296" r="44" fill="#228848"/><circle cx="328" cy="296" r="28" fill="#1b6e3a"/><circle cx="328" cy="296" r="12" fill="#e9f1ec"/>
+    <path d="M400 230 a90 90 0 0 1 0 130" stroke="#d6603c" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <path d="M256 236 a80 80 0 0 0 0 118" stroke="#d6603c" stroke-width="12" fill="none" stroke-linecap="round" opacity=".85"/>
+    <rect x="40" y="40" width="190" height="352" rx="34" fill="#0f1a14"/>
+    <rect x="50" y="50" width="170" height="332" rx="26" fill="#16261d"/>
+    <rect x="105" y="60" width="60" height="16" rx="8" fill="#0f1a14"/>
+    <defs><linearGradient id="cv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#93c7ac"/><stop offset="1" stop-color="#228848"/></linearGradient></defs>
+    <rect x="68" y="96" width="134" height="134" rx="12" fill="url(#cv)"/>
+    <circle cx="135" cy="163" r="34" fill="#16261d" opacity=".35"/>
+    <path d="M128 147 v32 l26 -16z" fill="#e9f1ec"/>
+    <rect x="68" y="246" width="110" height="10" rx="5" fill="#e9f1ec"/>
+    <rect x="68" y="264" width="76" height="8" rx="4" fill="#93c7ac"/>
+    <rect x="68" y="288" width="134" height="5" rx="2.5" fill="#25392d"/><rect x="68" y="288" width="82" height="5" rx="2.5" fill="#93c7ac"/>
+    <circle cx="135" cy="326" r="20" fill="#93c7ac"/><rect x="129" y="317" width="4" height="18" rx="2" fill="#16261d"/><rect x="137" y="317" width="4" height="18" rx="2" fill="#16261d"/>
+    <path d="M88 318 l-12 8 12 8z M100 318 l-12 8 12 8z" fill="#e9f1ec"/>
+    <path d="M170 318 l12 8 -12 8z M182 318 l12 8 -12 8z" fill="#e9f1ec"/>
+    <rect x="68" y="358" width="134" height="4" rx="2" fill="#25392d"/><rect x="68" y="358" width="40" height="4" rx="2" fill="#e9f1ec"/>
+  </svg>
+</div></header>
+
+<section class="band" aria-labelledby="was"><div class="wrap">
+  <h2 id="was">Was Klangraum kann</h2>
+  <p class="lead">Die App spricht direkt mit den Lautsprechern im WLAN. Ein eigenes Konto oder ein Server ist dafür überflüssig.</p>
+  <div class="feat">
+    <div><h3>Jetzt läuft</h3><p>Cover, Titel, Spulen, Pause, Weiter, Zufall und Wiederholen für den gewählten Raum.</p></div>
+    <div><h3>Räume und Gruppen</h3><p>Räume zusammenschalten und trennen, Lautstärke je Raum oder für die ganze Gruppe.</p></div>
+    <div><h3>YouTube Music</h3><p>Titel und Musikvideos suchen und über das in Sonos verknüpfte Konto abspielen.</p></div>
+    <div><h3>YouTube-Playlists</h3><p>Nach der Anmeldung mit Google: Playlists ansehen, abspielen, anlegen, umbenennen und sortieren.</p></div>
+    <div><h3>TuneIn Radio</h3><p>Sender suchen, Sender in der Nähe und zuletzt gehörte Sender mit einem Tipp starten.</p></div>
+    <div><h3>Lautstärketasten</h3><p>Solange die App offen ist, regeln die Tasten des iPhones den gewählten Sonos-Raum.</p></div>
+  </div>
+</div></section>
+
+<section class="band priv" id="datenschutz" aria-labelledby="ds"><div class="wrap">
+  <h2 id="ds">Datenschutzerklärung</h2>
+  <p class="meta">Stand: 17. Dezember 2026</p>
+  <div class="sum"><p><strong>Kurz gesagt:</strong> Klangraum verarbeitet deine Daten ausschließlich auf deinem iPhone und in deinem Heimnetz. Der Entwickler erhält keine Daten von dir. Die App enthält weder Werbung noch Analyse- oder Tracking-Werkzeuge.</p></div>
+
+  <h3>1. Worum es geht</h3>
+  <p>Klangraum ist eine privat entwickelte iPhone-App zur Steuerung von Sonos-Lautsprechern im eigenen Heimnetz. Diese Erklärung beschreibt, welche Daten die App verarbeitet, wohin sie gelangen und wie du die Kontrolle darüber behältst.</p>
+
+  <h3>2. Lautsprecher im Heimnetz</h3>
+  <p>Klangraum findet deine Sonos-Lautsprecher per Bonjour im WLAN und steuert sie direkt über das lokale Netzwerk. Dabei werden Befehle wie Wiedergabe, Lautstärke oder Gruppierung sowie Informationen über den laufenden Titel zwischen iPhone und Lautsprechern ausgetauscht. Diese Kommunikation bleibt in deinem Heimnetz. Für den Zugriff fragt iOS einmalig nach der Erlaubnis für das lokale Netzwerk.</p>
+
+  <h3>3. Suche bei TuneIn und YouTube Music</h3>
+  <p>Wenn du nach Radiosendern oder Musik suchst, sendet Klangraum deinen Suchbegriff direkt an die jeweiligen Anbieter: an TuneIn (opml.radiotime.com) bzw. an YouTube Music (music.youtube.com). Cover und Senderlogos werden von deren Servern geladen. Dabei erhalten diese Anbieter technisch bedingt auch deine IP-Adresse. Es gelten die Datenschutzbestimmungen von <a href="https://tunein.com/policies/privacy/">TuneIn</a> und <a href="https://policies.google.com/privacy">Google</a>.</p>
+
+  <h3>4. Anmeldung mit Google für YouTube-Playlists</h3>
+  <p>Die Anmeldung ist freiwillig und nur für die Verwaltung deiner YouTube-Playlists nötig. Sie läuft über die Anmeldeseite von Google; dein Passwort gibst du ausschließlich bei Google ein.</p>
+  <ul>
+    <li><strong>Berechtigung:</strong> Klangraum fragt den Zugriff auf dein YouTube-Konto an (Bereich „youtube“).</li>
+    <li><strong>Verwendung:</strong> Die App nutzt diesen Zugriff ausschließlich auf deine Aktion hin, um deine Playlists und deren Titel anzuzeigen, Playlists anzulegen, umzubenennen, zu löschen und Titel hinzuzufügen, zu entfernen oder umzusortieren.</li>
+    <li><strong>Speicherung:</strong> Das Zugangstoken von Google liegt verschlüsselt im Schlüsselbund deines iPhones. Es verlässt das Gerät nur in Richtung der Google-Schnittstellen.</li>
+    <li><strong>Weitergabe:</strong> Daten aus deinem Google-Konto werden an niemanden weitergegeben, weder an den Entwickler noch an Dritte, und weder für Werbung noch zum Trainieren von KI-Modellen verwendet.</li>
+    <li><strong>Widerruf:</strong> Du kannst dich in Klangraum unter Einstellungen abmelden und den Zugriff jederzeit in deinem Google-Konto unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen.</li>
+  </ul>
+  <p>Klangraum nutzt die YouTube API Services. Es gelten die <a href="https://www.youtube.com/t/terms">Nutzungsbedingungen von YouTube</a> und die <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>. Die Nutzung und Übertragung von Informationen, die Klangraum von Google-APIs erhält, entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
+
+  <h3>5. Auf dem iPhone gespeicherte Einstellungen</h3>
+  <p>Damit die App beim nächsten Start sofort bereit ist, speichert sie auf deinem iPhone: die Adressen deiner Lautsprecher im Heimnetz, den zuletzt gewählten Raum, das von deinem Sonos-System übernommene Abspielformat für YouTube Music, zuletzt gehörte Radiosender, deine Google-Client-ID und deine Einstellungen. Diese Daten bleiben auf dem Gerät und werden mit dem Löschen der App entfernt.</p>
+
+  <h3>6. Deine Rechte</h3>
+  <p>Da der Entwickler keine Daten von dir erhält oder speichert, liegen alle Daten unter deiner Kontrolle: auf deinem iPhone, in deinem Sonos-System und in deinem Google-Konto. Für Daten bei TuneIn und Google wendest du dich an diese Anbieter.</p>
+
+  <h3>7. Kontakt</h3>
+  <p>Fragen zu Klangraum und zum Datenschutz erreichen den Entwickler über die Support-E-Mail-Adresse, die im Google-Anmeldedialog von Klangraum angezeigt wird.</p>
+</div></section>
+
+<footer class="band"><div class="wrap">Klangraum · privates Projekt · <a href="#start">Start</a> · <a href="#datenschutz">Datenschutz</a><br>Sonos, YouTube und TuneIn sind Marken ihrer jeweiligen Inhaber. Klangraum ist ein unabhängiges Projekt.</div></footer>
+</body>
+</html>
