@@ -17,8 +17,8 @@ h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sa
 a{color:var(--green)}
 .band{padding-block:clamp(28px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1180px;margin:0 auto}
-nav{position:sticky;top:0;z-index:2;background:var(--deep);color:#fff}
-nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav{position:sticky;top:0;z-index:2;background:var(--deep);color:#fff;padding:12px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 nav b{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:20px;margin-right:auto;display:flex;align-items:center;gap:10px}
 nav a{color:#fff;text-decoration:none;padding:10px 4px;font-weight:600}
 nav a:hover,nav a:focus-visible{text-decoration:underline}
@@ -35,14 +35,13 @@ nav a:hover,nav a:focus-visible{text-decoration:underline}
 .feat p{margin:0;color:var(--soft)}
 .feat div{border-top:3px solid var(--green);padding-top:14px}
 h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
-.lead{font-size:18px;color:var(--soft);max-width:46em;margin:12px 0 0}
+.lead{font-size:18px;color:var(--soft);margin:12px 0 0}
 .priv{background:var(--pist)}
-.priv .wrap{max-width:820px}
 .priv h3{font-size:20px;margin:34px 0 8px}
-.priv p,.priv li{max-width:68ch}
+
 .priv ul{padding-left:1.2em}
 .sum{background:var(--bg);border-left:4px solid var(--coral);padding:16px 20px;margin:24px 0 0;border-radius:4px}
-.sum p{margin:0}
+.sum p{margin:0;max-width:none}
 .meta{color:var(--soft);font-size:15px}
 footer{background:var(--deep);color:#dcefe3;font-size:15px}
 footer a{color:#fff}
